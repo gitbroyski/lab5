@@ -1,47 +1,80 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-<meta charset="UTF-8">
-<title>Моє Резюме</title>
+    <meta charset="UTF-8">
+    <title>Моє Резюме</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header>
-<h2>Сергій Збирко</h2>
-<p>Студент</p>
-<p>Вік: 18 років</p>
+<header id="header">
+    <h2>Сергій Збирко</h2>
+    <p>Студент</p>
+    <p>Вік: 18 років</p>
+
+    <button id="themeToggle">Змінити тему</button>
 </header>
 
 <main>
-<section>
-<h2>Про себе</h2>
-<p>Я студент, який вчиться на кібербезпекаря</p>
-</section>
+    <section class="section">
+        <h2>Про себе</h2>
+        <p>Я студент, який вчиться на кібербезпекаря</p>
+    </section>
 
-<section>
-<h2>Технічні навички</h2>
-<ul>
-<li><strong>Мови програмування:</strong> Python, C#</li>
-<li><strong>Бази даних:</strong> MySQL</li>
-<li><strong>Інструменти:</strong> Git, VS Code, PyCharm</li>
-<li><strong>Операційні системи:</strong> Windows</li>
-</ul>
-</section>
+    <section class="section">
+        <h2>Технічні навички</h2>
+        <ul>
+            <li>💻 <strong>Мови програмування:</strong> Python, C#</li>
+            <li>🗄️ <strong>Бази даних:</strong> MySQL</li>
+            <li>🛠️ <strong>Інструменти:</strong> Git, VS Code, PyCharm</li>
+            <li>🖥️ <strong>Операційні системи:</strong> Windows</li>
+        </ul>
+    </section>
 
-<section>
-<h2>Академічний досвід та проєкти</h2>
-<ul>
-<li>Лабораторні роботи з програмування</li>
-<li>Навчальні проєкти з HTML</li>
-<li>Практика роботи з Git</li>
-</ul>
-</section>
+    <section class="section">
+        <h2>Академічний досвід та проєкти</h2>
+        <ul>
+            <li>Лабораторні роботи з програмування</li>
+            <li>Навчальні проєкти з HTML</li>
+            <li>Практика роботи з Git</li>
+        </ul>
+    </section>
 
-<section>
-<h2>Хобі та інтереси</h2>
-<p>Відеоігри, футбол, технології, програмування.</p>
-</section>
+    <section class="section">
+        <h2>Хобі та інтереси</h2>
+        <p>Відеоігри, футбол, технології, програмування.</p>
+    </section>
+
+    <section class="section">
+        <h2>Коментарі користувачів</h2>
+        <div id="commentsContainer">
+            <p>Тут будуть коментарі з сервера...</p>
+        </div>
+    </section>
 </main>
 
+<div id="feedbackModal" class="modal">
+    <div class="modal-content">
+        <span id="closeModal" class="close-btn">&times;</span>
+        <h2>Форма зворотного зв'язку</h2>
+
+        <form id="feedbackForm" action="https://formspree.io/f/mpqygavd" method="POST">
+            <input type="text" name="name" placeholder="Ваше ім’я" required>
+            <input type="email" name="email" placeholder="Ваш email" required>
+            <input type="tel" name="phone" placeholder="Ваш телефон" required>
+            <textarea name="message" placeholder="Ваше повідомлення" required></textarea>
+            <button type="submit">Відправити</button>
+        </form>
+    </div>
+</div>
+
+<footer class="section">
+    <h2>Дані з localStorage</h2>
+    <div id="storageInfo">
+        <p>Тут буде інформація з localStorage...</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
